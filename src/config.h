@@ -1,0 +1,5 @@
+#ifndef SUGOROKU_CONFIG_H
+#define SUGOROKU_CONFIG_H
+#include "game_types.h"
+enum { DIE_SIDES = 6, STEP_MS = 500, MINI_TRANSITION_WAIT_MS = 1000, DICE_ANIMATION_MS = 1800, TARGET_FPS = 120 };
+#endif
